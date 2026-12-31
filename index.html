@@ -1,35 +1,185 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Md Rashedul Hasan | Software Engineer</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Md Rashedul Hasan, Software Engineer in Dhaka</title>
+    <meta name="description" content="Full stack software engineer in Dhaka, Bangladesh. Laravel, Vue.js and MySQL management information systems for humanitarian assistance and scholarships.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Md Rashedul Hasan, Software Engineer">
+    <meta property="og:description" content="Laravel, Vue.js and MySQL management information systems for humanitarian assistance and scholarships.">
+    <meta property="og:url" content="https://rashed50702.github.io/">
+    <meta property="og:image" content="https://rashed50702.github.io/assets/img/rashedul-hasan.jpg">
+    <link rel="canonical" href="https://rashed50702.github.io/">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/tabler.min.css">
+    <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-    <header>
-        <h1>Md Rashedul Hasan</h1>
-        <p>Full Stack Software Engineer (Laravel, VueJS, MySQL)</p>
-        <p>Email: rashed50702@gmail.com | Phone: +8801770026431</p>
-        <p><a href="https://github.com/rashed50702">GitHub</a> | <a href="https://linkedin.com/in/rashed50702">LinkedIn</a></p>
+<nav class="site-nav sticky-top" aria-label="Main">
+    <div class="container-xl d-flex align-items-center justify-content-between gap-2">
+        <a href="#top" class="fw-bold d-none d-sm-inline">Rashedul Hasan</a>
+        <div class="d-flex gap-4"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+    </div>
+</nav>
+
+<main id="top">
+    <header class="hero">
+        <div class="container-xl">
+            <div class="row align-items-end g-4">
+                <div class="col-md-7 py-5">
+                    <h1 class="mb-4">Md Rashedul Hasan</h1>
+                    <p class="hero-lead mb-2">I build the software that carries zakat, scholarships and emergency relief from application to report.</p>
+                    <p class="soft mb-4">Software engineer in Dhaka, Bangladesh, with 7+ years in PHP, Laravel, Vue.js and MySQL.</p>
+                    <div class="d-flex flex-wrap gap-2"><a href="mailto:rashed50702@gmail.com" class="btn btn-indigo">Email me</a><a href="https://github.com/rashed50702" class="btn btn-line" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/rashed50702" class="btn btn-line" target="_blank" rel="noopener">LinkedIn</a></div>
+                </div>
+                <div class="col-md-5"><img src="assets/img/rashedul-hasan.jpg" width="720" height="720" class="hero-photo" alt="Portrait of Md Rashedul Hasan"></div>
+            </div>
+        </div>
     </header>
-    <section id="about">
-        <h2>About Me</h2>
-        <p>Full Stack Developer with 6+ years of experience in PHP, Laravel, VueJS, and MySQL. Proven ability to build scalable, user-focused web applications across diverse domains.</p>
+
+    <section class="record" aria-labelledby="record-title">
+        <div class="container-xl">
+            <h2 class="section-title mb-2" id="record-title">Follow one application through the system</h2>
+            <p class="mb-4">This is the lifecycle behind Insaniat, the humanitarian assistance module I designed. Choose a stage.</p>
+            <div class="stages" role="tablist" aria-label="Application stages">
+                <button type="button" class="stage" role="tab" id="stage-0" aria-controls="stage-panel" aria-selected="true" data-text="An applicant's request enters the system, and the server validates it before anything is saved.">Intake</button>
+                <button type="button" class="stage" role="tab" id="stage-1" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-text="Staff assess the request through a defined workflow, with user roles agreed in the requirements document I wrote.">Assessment</button>
+                <button type="button" class="stage" role="tab" id="stage-2" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-text="Role-based access controls who can make a decision. The audit trail keeps a record of it.">Approval</button>
+                <button type="button" class="stage" role="tab" id="stage-3" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-text="Disbursement happens in the same system as the application it belongs to, so its history stays in one place.">Disbursement</button>
+                <button type="button" class="stage" role="tab" id="stage-4" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-text="Financial, beneficiary and project data comes out as Bangla-ready PDFs and formatted Excel files.">Reporting</button>
+            </div>
+            <p class="stage-panel mb-0" role="tabpanel" id="stage-panel" aria-labelledby="stage-0" tabindex="0">An applicant's request enters the system, and the server validates it before anything is saved.</p>
+        </div>
     </section>
-    <section id="projects">
-        <h2>Highlighted Projects</h2>
-        <ul>
-            <li><strong>Genius Portal Management:</strong> Laravel + Livewire system for student learning and stipend tracking.</li>
-            <li><strong>Scholarship Application System:</strong> Full-stack Laravel app for application submission, review, and award letters.</li>
-            <li><strong>Sales ERP:</strong> Inventory and reporting system using Laravel and VueJS.</li>
-        </ul>
+
+    <section class="section" id="work">
+        <div class="container-xl">
+            <h2 class="section-title">Selected work</h2>
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <article class="project">
+                        <h3 class="mb-2">Insaniat humanitarian assistance MIS</h3>
+                        <p>A core module of CZM MIS, a platform with 500+ users. It covers assistance applications from intake to reporting. I wrote the SRS, defined the workflows and roles, and built the modular backend, REST APIs and Vue.js interface.</p>
+                        <p class="soft mb-0">Laravel, Vue.js, MySQL</p>
+                    </article>
+                    <article class="project">
+                        <h3 class="mb-2">Genius Scholarship MIS</h3>
+                        <p>A scholarship platform serving 20,000+ users, covering applicant registration, assessment, award letter generation and reporting on large datasets.</p>
+                        <p class="soft mb-0">Laravel, Livewire, MySQL</p>
+                    </article>
+                    <article class="project pb-0">
+                        <h3 class="mb-2">Staff chatbot for application lookups</h3>
+                        <p>An LLM-based assistant inside CZM MIS that lets staff ask for application information in conversation.</p>
+                        <p class="soft mb-0">Laravel, Groq API</p>
+                    </article>
+                </div>
+                <div class="col-lg-5">
+                    <article class="project">
+                        <h3 class="mb-2">Open source for Bangla documents</h3>
+                        <p class="sample mb-3" lang="bn">বাংলা ও <span lang="en">English</span> একই <span lang="en">PDF</span> ফাইলে</p>
+                        <p class="mb-2"><a href="https://github.com/rashed50702/laravel-bangla-pdf" target="_blank" rel="noopener" class="fw-bold">laravel-bangla-pdf</a><br>A Laravel package for PDFs that mix Bangla and English, built on mPDF.</p>
+                        <p class="mb-2"><a href="https://github.com/rashed50702/datatables-bangla-export" target="_blank" rel="noopener" class="fw-bold">datatables-bangla-export</a><br>A DataTables demo with Bangla support in PDF, Excel, CSV and print exports.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
     </section>
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email: rashed50702@gmail.com</p>
-        <p>Phone: +8801770026431</p>
-        <p>Location: Dhaka, Bangladesh</p>
+
+    <section class="section pt-0" id="experience">
+        <div class="container-xl">
+            <h2 class="section-title">Experience</h2>
+            <article class="job row g-2">
+                <div class="col-md-4"><h3 class="mb-0">Centre for Zakat Management</h3><p class="mb-0">Software Engineer<br><span class="soft">Deputy Manager (MIS)</span></p><p class="soft mb-0">Oct 2023 – Present</p></div>
+                <div class="col-md-8"><ul class="mb-0">
+                    <li>Develop and maintain CZM MIS, a multi-module platform used by 500+ people across operational teams.</li>
+                    <li>Designed and delivered six production modules: Insaniat, Ferdousi, Emergency Response Team, Secretariat, Annual Budget and Integrated Reports.</li>
+                    <li>Optimized MySQL reporting with indexing, eager loading and bulk aggregation, removing N+1 queries.</li>
+                    <li>Built role-based access, audit trails, activity tracking, and PDF and Excel reporting.</li>
+                    <li>Manage Linux deployment and production releases, and coordinate UAT with end users.</li>
+                </ul></div>
+            </article>
+            <article class="job row g-2">
+                <div class="col-md-4"><h3 class="mb-0">Planet Hack Ltd.</h3><p class="mb-0">Software Engineer</p><p class="soft mb-0">Jan 2019 – Jul 2021</p></div>
+                <div class="col-md-8"><ul class="mb-0">
+                    <li>Built REST APIs for Android and iOS clients, improving system throughput by 20%.</li>
+                    <li>Integrated the PayU payment gateway in production.</li>
+                    <li>Built a queue-based system for bulk SMS and email.</li>
+                    <li>Developed ERP systems for sales, clinics and garments, plus POS, attendance and appointment systems.</li>
+                </ul></div>
+            </article>
+            <article class="job row g-2">
+                <div class="col-md-4"><h3 class="mb-0">WaxwingSoft</h3><p class="mb-0">Software Engineer</p><p class="soft mb-0">Dec 2017 – Dec 2018</p></div>
+                <div class="col-md-8"><p class="mb-0">Built responsive web applications with Laravel, jQuery and Bootstrap, and delivered fixes and features for existing clients.</p></div>
+            </article>
+            <article class="job row g-2">
+                <div class="col-md-4"><h3 class="mb-0">Bangla Trac Miaki VAS</h3><p class="mb-0">Software Developer Intern</p><p class="soft mb-0">May 2017 – Aug 2017</p></div>
+                <div class="col-md-8"><p class="mb-0">Contributed to live web application features under senior supervision.</p></div>
+            </article>
+        </div>
     </section>
+
+    <section class="section pt-0" id="skills">
+        <div class="container-xl">
+            <div class="row gy-5 gx-lg-5">
+                <div class="col-lg-7">
+                    <h2 class="section-title">Skills</h2>
+                    <dl class="skills mb-0">
+                        <div class="row g-1"><dt class="col-sm-4">Languages</dt><dd class="col-sm-8">PHP 8, JavaScript, SQL, HTML, CSS, basic Python</dd></div>
+                        <div class="row g-1"><dt class="col-sm-4">Frameworks</dt><dd class="col-sm-8">Laravel, Livewire, Vue.js, Inertia.js, Blade, jQuery, Bootstrap, Tabler</dd></div>
+                        <div class="row g-1"><dt class="col-sm-4">Databases</dt><dd class="col-sm-8">MySQL and MariaDB; working knowledge of PostgreSQL and SQL Server</dd></div>
+                        <div class="row g-1"><dt class="col-sm-4">Integrations</dt><dd class="col-sm-8">REST APIs, payment gateways, SMS and email, queues, LLM APIs</dd></div>
+                        <div class="row g-1"><dt class="col-sm-4">Architecture</dt><dd class="col-sm-8">Service and repository pattern, modular design, RBAC, audit trails, SRS writing</dd></div>
+                        <div class="row g-1"><dt class="col-sm-4">Reporting</dt><dd class="col-sm-8">mPDF with Bangla Unicode, PhpSpreadsheet, dashboards</dd></div>
+                        <div class="row g-1"><dt class="col-sm-4">Delivery</dt><dd class="col-sm-8">Git, CI/CD, Linux, cPanel, Vite, unit and integration testing, UAT</dd></div>
+                    </dl>
+                </div>
+                <div class="col-lg-5">
+                    <h2 class="section-title">Education</h2>
+                    <p class="mb-3"><strong>MSc in CSE (Software Engineering)</strong><br>United International University<br><span class="soft">2023 – 2024</span></p>
+                    <p class="mb-3"><strong>Post-Graduate Diploma in IT</strong><br>IIT, University of Dhaka<br><span class="soft">2018 – 2019</span></p>
+                    <p class="mb-4"><strong>BBA, major in Finance</strong><br>Atish Dipankar University of Science &amp; Technology<br><span class="soft">2010 – 2015</span></p>
+                    <h3 class="fs-2 mb-2">Training and membership</h3>
+                    <p class="mb-2">Project Management for Professional Competencies, IBA, University of Dhaka, 2026</p>
+                    <p class="mb-2">Advanced Certificate for Management Professionals, IBA, University of Dhaka, 2025</p>
+                    <p class="mb-2">IsDB-BISEW IT Scholarship Program, 2016 – 2017</p>
+                    <p class="mb-0">Member, Bangladesh IT Professionals Network</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="contact section" id="contact">
+    <div class="container-xl">
+        <h2 class="section-title mb-2">Have a system to build or fix?</h2>
+        <p class="mb-4"><a class="contact-mail" href="mailto:rashed50702@gmail.com">rashed50702@gmail.com</a></p>
+        <div class="d-flex flex-wrap gap-4"><a href="https://www.linkedin.com/in/rashed50702" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/rashed50702" target="_blank" rel="noopener">GitHub</a><span>Azimpur, Dhaka, Bangladesh</span></div>
+    </div>
+</footer>
+
+<script>
+    const stages = [...document.querySelectorAll('.stage')], panel = document.getElementById('stage-panel');
+    const selectStage = (index, focus = false) => {
+        stages.forEach((stage, i) => {
+            stage.setAttribute('aria-selected', String(i === index));
+            stage.tabIndex = i === index ? 0 : -1;
+            stage.classList.toggle('is-done', i < index);
+        });
+        panel.textContent = stages[index].dataset.text;
+        panel.setAttribute('aria-labelledby', stages[index].id);
+        if (focus) stages[index].focus();
+    };
+    stages.forEach((stage, i) => {
+        stage.addEventListener('click', () => selectStage(i));
+        stage.addEventListener('keydown', (event) => {
+            const last = stages.length - 1;
+            const target = { ArrowRight: i === last ? 0 : i + 1, ArrowDown: i === last ? 0 : i + 1, ArrowLeft: i ? i - 1 : last, ArrowUp: i ? i - 1 : last, Home: 0, End: last }[event.key];
+            if (target === undefined) return;
+            event.preventDefault();
+            selectStage(target, true);
+        });
+    });
+</script>
 </body>
 </html>
