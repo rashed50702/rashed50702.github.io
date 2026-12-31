@@ -16,6 +16,7 @@ const scene = document.querySelector('.scene');
 const [intro, modules] = [document.querySelector('.scene-a'), document.querySelector('.scene-b')];
 const line = document.getElementById('line');
 const jobs = [...line.querySelectorAll('.job')];
+const links = [...document.querySelectorAll('.bar-links a')].map((link) => ({ link, section: document.querySelector(link.hash) }));
 export const view = { progress: 0 };
 
 const onScroll = () => {
@@ -25,6 +26,9 @@ const onScroll = () => {
         intro.classList.toggle('is-off', view.progress > .34);
         modules.classList.toggle('is-off', view.progress < .4);
     }
+    const atEnd = innerHeight + scrollY >= root.scrollHeight - 4;
+    const current = atEnd ? links.at(-1) : links.findLast(({ section }) => section.getBoundingClientRect().top < innerHeight * .5);
+    links.forEach((item) => item === current ? item.link.setAttribute('aria-current', 'true') : item.link.removeAttribute('aria-current'));
     const reach = innerHeight * .6;
     const box = line.getBoundingClientRect();
     line.style.setProperty('--f', clamp((reach - box.top) / box.height).toFixed(4));
@@ -33,13 +37,6 @@ const onScroll = () => {
 addEventListener('scroll', onScroll, { passive: true });
 addEventListener('resize', onScroll);
 onScroll();
-
-const links = [...document.querySelectorAll('.bar-links a')];
-const spy = new IntersectionObserver((entries) => entries.forEach((entry) => {
-    const link = links.find((item) => item.hash === `#${entry.target.id}`);
-    if (link) entry.isIntersecting ? link.setAttribute('aria-current', 'true') : link.removeAttribute('aria-current');
-}), { rootMargin: '-45% 0px -50% 0px' });
-links.forEach((link) => spy.observe(document.querySelector(link.hash)));
 
 const steps = [...document.querySelectorAll('.flow-step')];
 const sheets = [...document.querySelectorAll('.sheet')];

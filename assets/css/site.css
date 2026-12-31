@@ -133,16 +133,16 @@ a:hover { color: var(--ink); }
 .study { border-top: 1px solid var(--line); padding: 1rem 0; }
 .study strong { display: block; font-size: 1.15rem; }
 
-.end { background: #2a37a0; color: #fff; overflow: hidden; }
+.end { padding-top: clamp(3.5rem, 7vw, 5.5rem); background: #2a37a0; color: #fff; overflow: hidden; }
 .end h2 { color: #fff; }
 .end .soft { color: #dfe4ff; }
 .end .mail { color: #fff; font-size: clamp(1.45rem, 4.4vw, 3rem); font-weight: 800; font-stretch: 78%; line-height: 1.1; overflow-wrap: anywhere; }
 .end .act { border-color: #fff; color: #fff; }
 .end .act:hover { background: #fff; color: #2a37a0; }
-.who { position: relative; width: min(400px, 88%); aspect-ratio: 1; margin: 0 auto; perspective: 1000px; }
+.who { position: relative; width: 240px; aspect-ratio: 1; margin: 0 auto; perspective: 1000px; }
 .who .art-in { inset: 0; }
-.who .plate { position: absolute; inset: 14% 0 0; border-radius: 32px; background: #ff6f98; box-shadow: 0 40px 60px -30px rgba(5, 8, 40, .8); }
-.who .crop { position: absolute; inset: 0; border-radius: 0 0 32px 32px; overflow: hidden; transform: translateZ(45px); }
+.who .plate { position: absolute; inset: 14% 0 0; border-radius: 24px; background: #ff6f98; box-shadow: 0 40px 60px -30px rgba(5, 8, 40, .8); }
+.who .crop { position: absolute; inset: 0; border-radius: 0 0 24px 24px; overflow: hidden; }
 .who img { position: absolute; left: 0; bottom: -1px; width: 100%; height: auto; }
 
 @media (min-width: 992px), (min-width: 640px) and (max-height: 520px) {
